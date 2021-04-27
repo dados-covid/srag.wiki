@@ -1,0 +1,3 @@
+- [Síndrome respiratória aguda grave por COVID-19 em crianças e adolescentes no Brasil: perfil dos óbitos e letalidade hospitalar até a 38ᵃ Semana Epidemiológica de 2020](https://www.scielo.br/scielo.php?pid=S2237-96222020000500703&script=sci_arttext)
+
+- [COVID-19: SBP avalia que letalidade da doença em crianças está em queda](https://www.sbp.com.br/imprensa/detalhe/nid/covid-19-sbp-avalia-que-letalidade-da-doenca-em-criancas-esta-em-queda/)
