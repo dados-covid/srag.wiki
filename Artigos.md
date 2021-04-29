@@ -7,6 +7,7 @@ comentários (Victor):
 - acredito que cometeram um erro na idade, por pouco conhecimento do datasus.
 - crítica à metodologia: [correspondência](https://www.thelancet.com/journals/langlo/article/PIIS2214-109X(20)30431-9/fulltext)
 - suporte ao artigo, crítica à escassez de dados e publicações [correspondencia](https://www.thelancet.com/journals/langlo/article/PIIS2214-109X(20)30360-0/fulltext)
+- mais um apoio [comentário](https://www.thelancet.com/journals/langlo/article/PIIS2214-109X(20)30314-4/fulltext)
 
 
 ## Effect of socioeconomic inequalities and vulnerabilities on health-system preparedness and response to COVID-19 in Brazil: a comprehensive analysis
