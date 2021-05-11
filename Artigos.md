@@ -44,3 +44,10 @@ comentários (Victor):
 
 comentários:
 - belos gráficos
+
+## Quantificando o impacto da reabertura escolar durante a pandemia de covid-19
+> links: [artigo](https://www.abrasco.org.br/site/wp-content/uploads/2021/05/Nota-Reabertura-Escolar-5.pdf)
+
+comentários (Fernando):
+- 
+
