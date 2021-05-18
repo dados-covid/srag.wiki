@@ -16,38 +16,3 @@ comentários (Victor):
 
 ## Racial Disparities in COVID-19-related Deaths in Brazil: Black Lives Matter?
 > link: [artigo](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7878714/)
-
-## Síndrome respiratória aguda grave por COVID-19 em crianças e adolescentes no Brasil: perfil dos óbitos e letalidade hospitalar até a 38ᵃ Semana Epidemiológica de 2020
-> link: [artigo](https://www.scielo.br/scielo.php?pid=S2237-96222020000500703&script=sci_arttext)
-
-
-## COVID-19: SBP avalia que letalidade da doença em crianças está em queda
-> links: [materia](https://www.sbp.com.br/imprensa/detalhe/nid/covid-19-sbp-avalia-que-letalidade-da-doenca-em-criancas-esta-em-queda/), [nota técnica](https://www.sbp.com.br/fileadmin/user_upload/22972b-NT_-_Dados_Epidem_COVID-19_em_Pediatria.pdf)
-
-comentários (Victor):
-- acho que a situação mudou com a 2a onda, vale a pena investigar.
-
-
-## Painel de análise do excesso de mortalidade por causas naturais no Brasil em 2020 (CONASS)
-
-> link: [página](https://www.conass.org.br/indicadores-de-obitos-por-causas-naturais/)
-
-## Social distancing measures to control the COVID-19 pandemic: potential impacts and challenges in Brazil
-> links: [artigo](https://www.scielo.br/scielo.php?script=sci_arttext&pid=S1413-81232020006702423&lng=en&nrm=iso&tlng=en)
-
-comentários (Victor):
-- temática um pouco diferente, medidas de distanciamento social.
-- tem uma tabela interessante com as medidas, pode ajudar em outras análises
-
-## Government actions against the new coronavirus: evidence from the Brazilian states
-> link: [artigo](https://www.scielo.br/scielo.php?script=sci_arttext&pid=S0034-76122020000501429&tlng=en)
-
-comentários:
-- belos gráficos
-
-## Quantificando o impacto da reabertura escolar durante a pandemia de covid-19
-> links: [artigo](https://www.abrasco.org.br/site/wp-content/uploads/2021/05/Nota-Reabertura-Escolar-5.pdf)
-
-comentários:
-- Modelagem para a retomada de aulas presenciais em escolas públicas
-
