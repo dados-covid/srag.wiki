@@ -18,3 +18,6 @@ comentários (Victor):
 - crítica à metodologia: [correspondência](https://www.thelancet.com/journals/langlo/article/PIIS2214-109X(20)30431-9/fulltext)
 - suporte ao artigo, crítica à escassez de dados e publicações [correspondencia](https://www.thelancet.com/journals/langlo/article/PIIS2214-109X(20)30360-0/fulltext)
 - mais um apoio [comentário](https://www.thelancet.com/journals/langlo/article/PIIS2214-109X(20)30314-4/fulltext)
+
+## [mai/20] Análise socioeconômica da taxa de letalidade da COVID-19 no Brasil
+> link: [artigo](https://ponte.org/wp-content/uploads/2020/05/NT11-An%C3%A1lise-descritiva-dos-casos-de-COVID-19.pdf)
