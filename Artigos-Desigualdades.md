@@ -1,6 +1,9 @@
 ## [abr/21] Effect of socioeconomic inequalities and vulnerabilities on health-system preparedness and response to COVID-19 in Brazil: a comprehensive analysis
 > link: [artigo](https://www.thelancet.com/journals/langlo/article/PIIS2214-109X(21)00081-4/fulltext)
 
+## [mar/21] Detecting space–time clusters of COVID‑19 in Brazil: mortality, inequality, socioeconomic vulnerability, and the relative risk of the disease in Brazilian municipalities
+> link: [artigo](https://link.springer.com/content/pdf/10.1007/s10109-020-00344-0.pdf)
+
 ## [mar/21] Racial Disparities in COVID-19-related Deaths in Brazil: Black Lives Matter?
 > link: [artigo](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7878714/)
 
