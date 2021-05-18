@@ -1,3 +1,4 @@
 Home para outras wikis...
 
-* [Artigos](Artigos)
+* [Artigos Crianças e Adolescentes](Artigos-Crianças-e-Adolescentes)
+* [Artigos Desigualdades](Artigos-Desigualdades)
